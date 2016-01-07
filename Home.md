@@ -1,1 +1,1 @@
-[[https://github.com/Aloto10107/robotics/tree/master/images/photo.png]]
+[[https://github.com/Aloto10107/robotics/blob/master/images/photo.png]]
